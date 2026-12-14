@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1>Updation form</h1>
+        <form method="post">
+            <h2>{{form.as_p}}</h2>
+            {% csrf_token %}
+            <button>Update</button>
+        </form>
+    </center>
+    
+</body>
+</html>
